@@ -1,0 +1,18 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+
+chroma_db/
+chroma_db_backup_*/
+
+# Local configuration backup
+pyproject.toml.before-bom-fix
+
+# Local BM25 diagnostic outputs
+tests/bm25_batch_01.txt
+tests/bm25_case_*.txt
+tests/bm25_diagnostics.txt
+tests/bm25_relevance.csv
+tests/bm25_relevance.json

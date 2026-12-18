@@ -1,0 +1,18 @@
+[project]
+name = "seo-rag-bot"
+version = "0.1.0"
+description = "Local SEO knowledge assistant using RAG, Ollama and ChromaDB"
+requires-python = ">=3.13"
+dependencies = [
+    "ollama==0.6.5",
+    "chromadb==1.5.9",
+    "numpy==2.5.5",
+    "streamlit==1.68.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
