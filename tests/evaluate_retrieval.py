@@ -16,7 +16,7 @@ RRF_K = 60
 
 
 def tokenize(text):
-    return re.findall(r"[^\W_]+", text.lower(), flags=re.UNICODE)
+    return re.findall(r"[a-zа-яё0-9]+", text.lower())
 
 
 def bm25(query, documents, k1=1.5, b=0.75):

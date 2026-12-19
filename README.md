@@ -1,4 +1,4 @@
-# SEO RAG Assistant
+﻿# SEO RAG Assistant
 
 Учебный проект локального RAG-ассистента для поиска информации в документации Google и Яндекса.
 
@@ -54,7 +54,7 @@
 
 Клонирование репозитория:
 
-    git clone <repository-url>
+    git clone https://github.com/redsea1970/seo-rag-bot.git
     cd seo-rag-bot
 
 Создание виртуального окружения:
@@ -117,7 +117,7 @@ Ollama должна быть запущена во время индексаци
 
 Последний подтверждённый результат:
 
-    13 passed in 0.42s
+    13 passed in 0.54s
 
 ## Benchmark retrieval
 
